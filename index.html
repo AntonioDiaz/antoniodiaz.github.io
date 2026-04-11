@@ -12,16 +12,16 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --bg: #09090e;
-      --bg2: #111117;
-      --bg3: #17171f;
-      --text: #e4e2dc;
-      --text2: rgba(228,226,220,0.55);
-      --text3: rgba(228,226,220,0.28);
-      --accent: #a08c6e;
-      --accent2: rgba(160,140,110,0.18);
-      --border: rgba(255,255,255,0.07);
-      --border2: rgba(255,255,255,0.13);
+      --bg: #16161e;
+      --bg2: #1e1e28;
+      --bg3: #242430;
+      --text: #f0ede6;
+      --text2: rgba(240,237,230,0.72);
+      --text3: rgba(240,237,230,0.42);
+      --accent: #c4a97a;
+      --accent2: rgba(196,169,122,0.18);
+      --border: rgba(255,255,255,0.11);
+      --border2: rgba(255,255,255,0.2);
     }
 
     html { scroll-behavior: smooth; }
@@ -45,7 +45,7 @@
       align-items: center;
       padding: 0 2.5rem;
       height: 60px;
-      background: rgba(9,9,14,0.82);
+      background: rgba(22,22,30,0.88);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
       border-bottom: 0.5px solid var(--border);
@@ -426,6 +426,24 @@
     }
 
     .timeline-sub { font-size: 13px; color: var(--text3); }
+
+    .timeline-title a {
+      color: var(--text);
+      text-decoration: none;
+      border-bottom: 0.5px solid rgba(196,169,122,0.35);
+      padding-bottom: 1px;
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    .timeline-title a:hover { color: var(--accent); border-color: var(--accent); }
+
+    .cert-name a {
+      color: var(--text2);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .cert-name a:hover { color: var(--text); }
 
     /* CONTACT */
     .contact-section {
@@ -850,14 +868,9 @@
         <span class="contact-link-label">github.com/AntonioDiaz</span>
         <span class="contact-arrow">↗</span>
       </a>
-      <a href="/cdn-cgi/l/email-protection#5839362c37363137763c31392276392a2a372137183f35393134763b3735" class="contact-link">
+      <a href="mailto:antonio.diaz.arroyo@gmail.com" class="contact-link">
         <div class="contact-icon">@</div>
-        <span class="contact-link-label"><span class="__cf_email__" data-cfemail="2948475d46474046074d40485307485b5b465046694e44484045074a4644">[email&#160;protected]</span></span>
-        <span class="contact-arrow">↗</span>
-      </a>
-      <a href="https://twitter.com/dev_adiaz" class="contact-link" target="_blank">
-        <div class="contact-icon">TW</div>
-        <span class="contact-link-label">twitter / @dev_adiaz</span>
+        <span class="contact-link-label">antonio.diaz.arroyo@gmail.com</span>
         <span class="contact-arrow">↗</span>
       </a>
       <a href="https://www.codewars.com/users/AntonioDiaz" class="contact-link" target="_blank">
